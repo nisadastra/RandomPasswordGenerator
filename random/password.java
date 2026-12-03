@@ -18,7 +18,7 @@ public class password{
     boolean upper = askYesNo(input, "is it included uppercase letter? (y/n): ");
     boolean lower = askYesNo(input, "is it included lowercase letter? (y/n): ");
     boolean digit = askYesNo(input, "is it included digits? (y/n): ");
-    boolean symbol = askYesNo(input, "is it included sembols? (y/n): ");
+    boolean symbol = askYesNo(input, "is it included symbols? (y/n): ");
     String pool = buildpool(upper, lower, digit, symbol); 
     System.out.println(randomPassword(pool, length));
     input.close();
